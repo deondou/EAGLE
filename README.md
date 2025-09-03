@@ -28,11 +28,14 @@ pip install -r requirements.txt
 
 If you use this work, please cite our paper:
 ```
-@article{eagle2025,
-  title={Enhancing Uncertainty Estimation in LLMs with Expectation of Aggregated Internal Belief},
-  author={Anonymous},
-  journal={Under Review},
-  year={2025}
+@misc{xiao2025enhancinguncertaintyestimationllms,
+ title={Enhancing Uncertainty Estimation in LLMs with Expectation of Aggregated Internal Belief}, 
+ author={Zeguan Xiao and Diyang Dou and Boya Xiong and Yun Chen and Guanhua Chen},
+ year={2025},
+ eprint={2509.01564},
+ archivePrefix={arXiv},
+ primaryClass={cs.CL},
+ url={https://arxiv.org/abs/2509.01564}, 
 }
 ```
 
